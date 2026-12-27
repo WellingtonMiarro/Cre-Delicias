@@ -1,0 +1,7 @@
+# dados da loja: pedidos, enderecos de clientes, senha e fotos (nunca publicar)
+dados/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env

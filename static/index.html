@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Crê Delícias Doceria</title>
+<meta name="claude:search" content="Loja online da doceria Crê Delícias, em Campo Grande. O visitante gira os doces em 3D, filtra o cardápio, monta um copo da felicidade, joga um minijogo e fecha o pedido pelo WhatsApp. Inclui painel administrador de preços, estoque e pedidos. Visual rosa, chocolate e creme.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Bolos, copos da felicidade, brownies e doces gourmet em Campo Grande, MS. Peça para entrega ou retirada.">
+<meta name="theme-color" content="#f6c6d1">
+<link rel="icon" href="img/sMorango.webp">
+<link rel="preload" href="fonts/bagel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.js"}}</script>
+</head>
+<body>
+<a class="pular" href="#cardapio">Ir para o cardápio</a>
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio">Crê Delícias</a>
+  <nav aria-label="Principal"><a href="#cardapio">Cardápio</a><a href="#monte">Monte seu copo</a><a href="#festas">Festas</a><a href="#jogo">Jogo</a><a href="#visite">Visite</a></nav>
+  <button class="sacola" data-abre="sacola">Sacola <b data-qtd>0</b></button>
+</header>
+
+<main id="site">
+<section class="hero" id="inicio">
+  <img class="hero-img" src="img/hero.webp" alt="Copo da felicidade com morangos, brownie e creme de ninho">
+  <canvas id="c-hero" aria-label="Copo da felicidade em 3D. Arraste para girar e toque para jogar granulado."></canvas>
+  <div class="hero-txt">
+    <h1>Crê que dá para resistir?</h1>
+    <p>Doces feitos com carinho, do nosso jeito para você. Prontos para entrega ou retirada no Parati.</p>
+    <a class="bt forte" href="#cardapio">Escolher meu doce</a>
+  </div>
+  <div class="rotulos" id="rotulos" aria-hidden="true"></div>
+  <div class="hero-ctl">
+    <label for="abre">Abrir o copo</label>
+    <input type="range" id="abre" min="0" max="100" value="0">
+    <span class="dica">Arraste o copo para girar. Toque para jogar granulado.</span>
+  </div>
+  <svg class="calda" id="calda" aria-hidden="true"></svg>
+</section>
+
+<section class="faixa" aria-label="Informações rápidas">
+  <p id="f-aberto"><b>…</b><span></span></p>
+  <p><b id="f-prazo"></b><span>para entregar</span></p>
+  <p><b id="f-min"></b><span>pedido mínimo</span></p>
+  <p><b>5,0 no Google</b><span>com 21 avaliações</span></p>
+</section>
+<p class="aviso" id="aviso" hidden></p>
+
+<section class="cardapio" id="cardapio">
+  <div class="cab"><h2>Cardápio</h2>
+    <label class="busca"><span class="so-leitor">Buscar no cardápio</span><input id="busca" type="search" placeholder="Buscar: ninho, maracujá, bolo…" autocomplete="off"></label></div>
+  <div class="cats" id="cats" role="group" aria-label="Categorias"></div>
+  <div class="grade" id="grade" aria-live="polite"></div>
+</section>
+
+<section class="monte" id="monte">
+  <div class="monte-palco"><canvas id="c-monte" aria-label="Seu copo em 3D"></canvas><p class="vazio" id="m-vazio">Toque em um sabor para começar</p></div>
+  <div class="monte-ops">
+    <h2>Monte seu copo da felicidade</h2>
+    <p>Escolha até 5 camadas, de baixo para cima, e finalize com a cobertura. A loja confirma o preço e se dá para fazer.</p>
+    <h3>Camadas <span id="m-conta">0 de 5</span></h3>
+    <div class="sabores" id="sabores"></div>
+    <h3>Cobertura</h3>
+    <div class="opcoes" id="topos"></div>
+    <h3>Tamanho</h3>
+    <div class="opcoes" id="tams"></div>
+    <div class="linha"><button class="bt" id="m-volta">Tirar última</button><button class="bt" id="m-sorte">Me surpreenda</button></div>
+    <a class="bt forte" id="m-zap" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+  </div>
+</section>
+
+<section class="festas" id="festas">
+  <div class="festas-txt">
+    <h2>Vai ter festa? A gente adoça.</h2>
+    <p>Aniversários, reuniões e datas especiais. Conte o que você precisa e receba o orçamento pelo WhatsApp.</p>
+    <img src="img/kitFesta.webp" alt="Bolo com vela e caixinha de docinhos" loading="lazy">
+  </div>
+  <form id="f-festa">
+    <label>Qual é a ocasião?<select id="fe-ocasiao" data-g><option>Aniversário</option><option>Casamento ou noivado</option><option>Chá de bebê ou revelação</option><option>Reunião ou empresa</option><option>Escola</option><option>Outra ocasião</option></select></label>
+    <div class="dois"><label>Data<input type="date" id="fe-data" data-g required></label><label>Pessoas<input type="number" id="fe-pessoas" data-g min="1" max="999" inputmode="numeric" placeholder="20" required></label></div>
+    <label>O que você quer na mesa?<textarea id="fe-texto" data-g rows="3" placeholder="Bolo Dois Amores, 50 brigadeiros…"></textarea></label>
+    <button class="bt forte">Preparar mensagem</button>
+    <p class="pronto" id="fe-ok" hidden></p>
+  </form>
+</section>
+
+<section class="jogo" id="jogo">
+  <div class="jogo-txt"><h2>Chuva de brigadeiros</h2>
+    <p>Encha o copo sem deixar cair pimenta. Mova com o dedo, o mouse ou as setas do teclado.</p>
+    <ul><li><img src="img/sBrig.webp" alt="">Brigadeiro, 1 ponto</li><li><img src="img/sNinho.webp" alt="">Ninho, 2 pontos</li><li><img src="img/sMorango.webp" alt="">Morango, 5 pontos</li><li><img src="img/sPimenta.webp" alt="">Pimenta, perde uma vida</li></ul>
+    <p class="recorde">Seu recorde: <b id="j-rec">0</b></p></div>
+  <div class="jogo-tela"><canvas id="c-jogo" tabindex="0" aria-label="Jogo Chuva de brigadeiros"></canvas><div class="jogo-hud"><span id="j-pts">0</span><span id="j-vidas"></span></div>
+    <div class="jogo-capa" id="j-capa"><strong id="j-msg">Pronto para pegar todos?</strong><button class="bt forte" id="j-ir">Jogar</button></div></div>
+</section>
+
+<section class="visite" id="visite">
+  <div><h2>Vem adoçar o dia com a gente</h2><p id="v-end"></p>
+    <div class="linha"><a class="bt forte" id="v-mapa" target="_blank" rel="noopener">Abrir no mapa</a><a class="bt" id="v-zap" target="_blank" rel="noopener">WhatsApp</a><a class="bt" id="v-insta" target="_blank" rel="noopener">Instagram</a><a class="bt" id="v-ifood" target="_blank" rel="noopener">iFood</a></div>
+    <p id="v-tel"></p><p>Consumo no local, retirada ou entrega. Aceita dinheiro, Pix e cartões de crédito e débito.</p></div>
+  <div><h3>Horários</h3><dl id="v-horas"></dl></div>
+  <div class="falas"><h3>Quem provou, avaliou no Google</h3>
+    <blockquote>Muito bom, os doces são maravilhosos, sem contar o acolhimento.<cite>Emilly Victoria</cite></blockquote>
+    <blockquote>Os alunos adoraram e os professores também.<cite>ALF DRIVER 67</cite></blockquote></div>
+</section>
+<footer><span class="marca">Crê Delícias</span><p>Imagens ilustrativas. Preços e disponibilidade sujeitos a confirmação.</p><a href="#admin">Área do administrador</a></footer>
+</main>
+
+<main id="admin" hidden></main>
+
+<nav class="barra" aria-label="Atalhos"><a href="#cardapio">Cardápio</a><a href="#monte">Monte</a><a href="#jogo">Jogo</a><a href="#visite">Visite</a><button data-abre="sacola">Sacola <b data-qtd>0</b></button></nav>
+
+<dialog id="d-prod" class="d-prod" aria-labelledby="p-nome"><button class="x" data-fecha aria-label="Fechar">×</button>
+  <div class="p-palco" id="p-palco"><img id="p-img" alt=""><canvas id="c-prod"></canvas><button class="bt mini" id="p-troca" hidden>Ver em 3D</button><span class="dica" id="p-dica">Arraste para girar</span></div>
+  <div class="p-txt"><h2 id="p-nome"></h2><p id="p-desc"></p><p id="p-est" class="est"></p>
+    <div class="p-compra"><strong id="p-preco"></strong><div class="qtd"><button id="p-menos" aria-label="Diminuir">−</button><output id="p-q">1</output><button id="p-mais" aria-label="Aumentar">+</button></div></div>
+    <button class="bt forte" id="p-add">Colocar na sacola</button></div>
+</dialog>
+
+<dialog id="d-sacola" class="gaveta" aria-labelledby="s-tit"><button class="x" data-fecha aria-label="Fechar">×</button><h2 id="s-tit">Sua sacola</h2><div id="s-corpo"></div></dialog>
+<div id="recado" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

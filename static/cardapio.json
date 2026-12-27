@@ -1,0 +1,653 @@
+{
+ "loja": {
+  "nome": "Crê Delícias",
+  "whatsapp": "5567999146853",
+  "telefone": "(67) 99914-6853",
+  "endereco": "Rua Francisco José Barreto, s/n, sobre esquina com a Rua da Divisão, Conj. Parati II, Campo Grande, MS, 79081-740",
+  "mapa": "https://maps.app.goo.gl/VXqHfYNhifYN89rW6",
+  "instagram": "https://instagram.com/credeliciascg",
+  "ifood": "https://www.ifood.com.br/delivery/campo-grande-ms/cre-delicias---doceria-jardim-parati/a411ae18-58a5-4112-8c11-3c56d38a742f",
+  "aviso": "",
+  "minimo": 1000,
+  "taxaMin": 500,
+  "taxaMax": 2500,
+  "prazo": "50 a 75 min",
+  "horarios": [
+   [
+    "10:00",
+    "17:00"
+   ],
+   [
+    "10:00",
+    "19:00"
+   ],
+   [
+    "10:00",
+    "19:00"
+   ],
+   [
+    "10:00",
+    "19:00"
+   ],
+   [
+    "10:00",
+    "17:00"
+   ],
+   null,
+   [
+    "10:00",
+    "19:00"
+   ]
+  ]
+ },
+ "categorias": [
+  {
+   "id": "ofertas",
+   "nome": "Ofertas do dia"
+  },
+  {
+   "id": "natal",
+   "nome": "Delícias natalinas"
+  },
+  {
+   "id": "bolos",
+   "nome": "Bolos a pronta-entrega"
+  },
+  {
+   "id": "compartilhar",
+   "nome": "Sobremesas para compartilhar"
+  },
+  {
+   "id": "combos",
+   "nome": "Combos da Crê"
+  },
+  {
+   "id": "fatias",
+   "nome": "Fatias de bolo"
+  },
+  {
+   "id": "chocotone",
+   "nome": "Fatias de chocotone"
+  },
+  {
+   "id": "copos",
+   "nome": "Copo da felicidade"
+  },
+  {
+   "id": "doces",
+   "nome": "Doces apaixonantes"
+  },
+  {
+   "id": "brownies",
+   "nome": "Brownies"
+  },
+  {
+   "id": "bombons",
+   "nome": "Bombom gourmet e pão de mel"
+  },
+  {
+   "id": "docinhos",
+   "nome": "Docinhos gourmet"
+  },
+  {
+   "id": "quitutes",
+   "nome": "Quitutes da Crê"
+  },
+  {
+   "id": "bebidas",
+   "nome": "Bebidas"
+  }
+ ],
+ "produtos": [
+  {
+   "id": 1,
+   "cat": "ofertas",
+   "nome": "Fatia de Bolo Dois Amores 150g",
+   "preco": 1500,
+   "desc": "Massa de chocolate com uma camada de brigadeiro de ninho e outra de brigadeiro 50% cacau. O recheio queridinho da Crê, em uma unidade de 150g.",
+   "m": "fatia2a",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 2,
+   "cat": "natal",
+   "nome": "Chocotone Recheado Brigadeiro Gourmet",
+   "preco": 14500,
+   "desc": "Chocotone artesanal com gotas de chocolate, recheado com brigadeiro 50% cacau, coberto com ganache e decorado com brigadeiros gourmet. 500g, com peso final recheado de 900g.",
+   "m": "chocotone",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 3,
+   "cat": "bolos",
+   "nome": "Bolo no Acetato Brigadeiro de Ninho 1,5kg",
+   "preco": 15000,
+   "desc": "Massa de baunilha com duas camadas de brigadeiro de ninho. Cobertura de brigadeiro de ninho, docinhos de ninho e chocolate branco.",
+   "m": "boloNinho",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 4,
+   "cat": "bolos",
+   "nome": "Bolo no Acetato Dois Amores 1,5kg",
+   "preco": 15300,
+   "desc": "Massa de chocolate com recheios de brigadeiro 50% cacau e brigadeiro de ninho. Finalizado com brigadeiro de ninho, docinhos e KitKat.",
+   "m": "bolo2a",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 5,
+   "cat": "bolos",
+   "nome": "Bolo no Acetato Dois Amores 500g",
+   "preco": 5500,
+   "desc": "Bolinho com recheio Dois Amores, morangos frescos e docinhos. Serve cerca de 2 pessoas.",
+   "m": "bolo2aP",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 6,
+   "cat": "bolos",
+   "nome": "Bolo no Acetato Dois Amores Massa Branca 1,5kg",
+   "preco": 14300,
+   "desc": "Massa de baunilha com recheios de brigadeiro 50% cacau e brigadeiro de ninho. Finalizado com brigadeiro de ninho, docinhos e KitKat.",
+   "m": "bolo2aB",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 7,
+   "cat": "bolos",
+   "nome": "Kit Festa: Bolo Dois Amores 450g + 6 Docinhos + Vela",
+   "preco": 9800,
+   "desc": "Bolinho de 450g no acetato com 6 docinhos: brigadeiro de ninho com Nutella, brigadeiro branco e brigadeiro de chocolate. A vela vai de brinde. Serve cerca de 2 pessoas.",
+   "m": "kitFesta",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 8,
+   "cat": "bolos",
+   "nome": "Torta de Ninho 900g",
+   "preco": 9000,
+   "desc": "Massa branca com recheio de brigadeiro de ninho, cobertura de chantininho, docinhos de ninho e KitKat.",
+   "m": "tortaNinho",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 9,
+   "cat": "compartilhar",
+   "nome": "Banoffee 1kg",
+   "preco": 9500,
+   "desc": "Base crocante, bananas frescas, muito doce de leite artesanal e uma cobertura generosa de mousse de ninho.",
+   "m": "banoffee",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 10,
+   "cat": "compartilhar",
+   "nome": "Banoffee 600g",
+   "preco": 6800,
+   "desc": "Base crocante, bananas frescas, doce de leite artesanal, mousse de ninho e canela. Para dividir, ou não.",
+   "m": "banoffee:.72",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 11,
+   "cat": "compartilhar",
+   "nome": "Bombom Aberto Ninho com Uvas Verdes 1,6kg",
+   "preco": 14500,
+   "desc": "Brigadeiro de ninho, uvas verdes e cobertura de ganache 50% cacau. Serve cerca de 10 pessoas.",
+   "m": "travUva",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 12,
+   "cat": "compartilhar",
+   "nome": "Bombom Aberto Ninho com Uvas Verdes 600g",
+   "preco": 5500,
+   "desc": "Brigadeiro de ninho, uvas verdes frescas e ganache 50% cacau. Serve de 2 a 3 pessoas.",
+   "m": "travUva:.72",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 13,
+   "cat": "compartilhar",
+   "nome": "Chocotone na Travessa 1,6kg",
+   "preco": 14500,
+   "desc": "Massa de chocotone com brigadeiro de ninho e brigadeiro de chocolate, raspas e docinhos por cima. Serve cerca de 10 pessoas.",
+   "m": "travChocotone",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 14,
+   "cat": "compartilhar",
+   "nome": "Chocotone na Travessa 600g",
+   "preco": 6800,
+   "desc": "Massa de chocotone com brigadeiro de ninho e brigadeiro de chocolate, raspas e docinhos por cima. Serve de 2 a 3 pessoas.",
+   "m": "travChocotone:.72",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 15,
+   "cat": "compartilhar",
+   "nome": "Mousse de Maracujá 1,6kg",
+   "preco": 13000,
+   "desc": "Mousse de maracujá em tamanho família. Serve cerca de 10 pessoas.",
+   "m": "travMaracuja",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 16,
+   "cat": "compartilhar",
+   "nome": "Mousse de Maracujá 1kg",
+   "preco": 9500,
+   "desc": "Mousse de maracujá ideal para comer em família. Serve cerca de 6 pessoas.",
+   "m": "travMaracuja:.86",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 17,
+   "cat": "compartilhar",
+   "nome": "Mousse de Maracujá 600g",
+   "preco": 5500,
+   "desc": "Mousse de maracujá para dividir com quem é especial. Serve de 2 a 3 pessoas.",
+   "m": "travMaracuja:.72",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 18,
+   "cat": "compartilhar",
+   "nome": "Travessa Explosão de Ouro Branco 1,6kg",
+   "preco": 15500,
+   "desc": "Camadas de brigadeiro de chocolate, brigadeiro de ninho e pedaços de Ouro Branco, com mousse de ninho e bombons por cima. Serve cerca de 10 pessoas.",
+   "m": "travBranco",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 19,
+   "cat": "combos",
+   "nome": "Combo Dupla da Crê",
+   "preco": 4990,
+   "desc": "As duas fatias queridinhas juntas: a Matilda, com camadas de chocolate, e a Dois Amores, com brigadeiro de chocolate e de ninho.",
+   "m": "dupla",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 20,
+   "cat": "combos",
+   "nome": "Combo Tropical",
+   "preco": 5090,
+   "desc": "Bombom Aberto de Ninho com Uvas Verdes, Copo Cremoso de Ninho com Abacaxi e Mousse de Maracujá.",
+   "m": "tropical",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 21,
+   "cat": "fatias",
+   "nome": "Fatia de Bolo Matilda",
+   "preco": 2700,
+   "desc": "A mais pedida da Crê. Massa de chocolate, duas camadas de brigadeiro 50% cacau e uma porção de brigadeiro gourmet para acompanhar. 250g.",
+   "m": "fatiaMatilda",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 22,
+   "cat": "fatias",
+   "nome": "Fatia de Bolo Dois Amores",
+   "preco": 2500,
+   "desc": "Massa de chocolate com duas camadas generosas: brigadeiro de chocolate e brigadeiro de ninho. 250g.",
+   "m": "fatia2a",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 23,
+   "cat": "fatias",
+   "nome": "Fatia de Bolo Explosão de Ouro Branco",
+   "preco": 2500,
+   "desc": "Pão de ló com uma camada de brigadeiro de Ouro Branco e outra de brigadeiro 50% cacau. 250g.",
+   "m": "fatiaBranco",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 24,
+   "cat": "chocotone",
+   "nome": "Fatia de Chocotone Ninho e Nutella",
+   "preco": 2500,
+   "desc": "Fatia de chocotone coberta com brigadeiro de ninho e Nutella. Cerca de 200g.",
+   "m": "chocNinho",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 25,
+   "cat": "chocotone",
+   "nome": "Fatia de Chocotone Ferrero Rocher",
+   "preco": 2500,
+   "desc": "Coberta com brigadeiro, mousse de chocolate e Nutella, com amendoim triturado e meio Ferrero Rocher. Cerca de 200g.",
+   "m": "chocRocher",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 26,
+   "cat": "copos",
+   "nome": "Copo da Felicidade Dois Amores com Brownie",
+   "preco": 3000,
+   "desc": "Brigadeiro de chocolate, brigadeiro de ninho e o brownie da casa. 300ml.",
+   "m": "copo2a",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 27,
+   "cat": "copos",
+   "nome": "Mini Copo da Felicidade Dois Amores com Brownie",
+   "preco": 2200,
+   "desc": "Brigadeiro de chocolate, brigadeiro de ninho e brownie, em um copo de 150ml.",
+   "m": "copoMini2a",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 28,
+   "cat": "copos",
+   "nome": "Mini Copo da Felicidade Ferrero Rocher",
+   "preco": 2300,
+   "desc": "Brigadeiro 50% cacau, mousse de chocolate, brownie, amendoim triturado, Nutella e meio Ferrero Rocher.",
+   "m": "copoRocher",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 29,
+   "cat": "doces",
+   "nome": "Bombom Aberto Ninho com Uvas Verdes",
+   "preco": 1700,
+   "desc": "Brigadeiro de ninho, uvas verdes e ganache 50% cacau. 145g.",
+   "m": "poteUva",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 30,
+   "cat": "doces",
+   "nome": "Copo Cremoso Ninho com Abacaxi",
+   "preco": 2200,
+   "desc": "Mousse de ninho, brigadeiro de ninho e doce artesanal de abacaxi em pedaços. 150ml.",
+   "m": "copoAbacaxi",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 31,
+   "cat": "doces",
+   "nome": "Mousse de Maracujá",
+   "preco": 1700,
+   "desc": "Mousse leve e cremoso com geleia artesanal de maracujá. Pote de 145ml.",
+   "m": "poteMaracuja",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 32,
+   "cat": "doces",
+   "nome": "Torta no Pote Maracujá Cremoso",
+   "preco": 2300,
+   "desc": "Massa de chocolate molhadinha, mousse de maracujá, ganache e geleia artesanal. 220ml.",
+   "m": "tortaMaracuja",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 33,
+   "cat": "doces",
+   "nome": "Torta no Pote Prestígio",
+   "preco": 2300,
+   "desc": "Massa de chocolate molhadinha com recheio cremoso de coco. 220ml.",
+   "m": "tortaCoco",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 34,
+   "cat": "brownies",
+   "nome": "Brownie da Crê",
+   "preco": 1400,
+   "desc": "Feito com chocolate 50%: casquinha por fora, macio e úmido por dentro.",
+   "m": "brownie",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 35,
+   "cat": "bombons",
+   "nome": "Bombom Gourmet Beijinho",
+   "preco": 700,
+   "desc": "Casquinha de chocolate com recheio de beijinho e um toque de coco.",
+   "m": "bombomCoco",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 36,
+   "cat": "bombons",
+   "nome": "Bombom Gourmet Chocolatudo",
+   "preco": 700,
+   "desc": "Casquinha de chocolate com recheio de brigadeiro de chocolate.",
+   "m": "bombomChoco",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 37,
+   "cat": "bombons",
+   "nome": "Pão de Mel Beijinho",
+   "preco": 1500,
+   "desc": "Pão de mel recheado com beijinho. O queridinho.",
+   "m": "melCoco",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 38,
+   "cat": "bombons",
+   "nome": "Pão de Mel Chocolatudo",
+   "preco": 1500,
+   "desc": "Pão de mel para quem ama chocolate.",
+   "m": "melChoco",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 39,
+   "cat": "bombons",
+   "nome": "Pão de Mel Doce de Leite",
+   "preco": 1500,
+   "desc": "Pão de mel com doce de leite. O clássico.",
+   "m": "melLeite",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 40,
+   "cat": "bombons",
+   "nome": "Pão de Mel Ninho com Nutella",
+   "preco": 1500,
+   "desc": "Pão de mel com recheio de ninho com Nutella.",
+   "m": "melNinho",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 41,
+   "cat": "docinhos",
+   "nome": "Caixinha de Docinhos Brigadeiro",
+   "preco": 2400,
+   "desc": "Caixinha com brigadeiros de chocolate.",
+   "m": "docChoco",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 42,
+   "cat": "docinhos",
+   "nome": "Caixinha de Docinhos Ninho com Nutella",
+   "preco": 2400,
+   "desc": "Quatro brigadeiros de ninho com Nutella.",
+   "m": "docNinho",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 43,
+   "cat": "docinhos",
+   "nome": "Caixinha de Docinhos Ninho com Nutella e Brigadeiro",
+   "preco": 2400,
+   "desc": "Quatro unidades, metade ninho com Nutella e metade brigadeiro de chocolate.",
+   "m": "docMix",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 44,
+   "cat": "quitutes",
+   "nome": "Biscoito de Nata",
+   "preco": 1800,
+   "desc": "Biscoitinho caseiro leve e delicado, que derrete na boca. Vai bem com café.",
+   "m": "biscoitos",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 45,
+   "cat": "quitutes",
+   "nome": "Suspiro",
+   "preco": 1500,
+   "desc": "Suspiros leves e crocantes.",
+   "m": "suspiros",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 46,
+   "cat": "bebidas",
+   "nome": "Água mineral com gás 500ml",
+   "preco": 500,
+   "desc": "",
+   "m": "aguaGas",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 47,
+   "cat": "bebidas",
+   "nome": "Água mineral sem gás 500ml",
+   "preco": 500,
+   "desc": "",
+   "m": "agua",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 48,
+   "cat": "bebidas",
+   "nome": "Coca-Cola 220ml",
+   "preco": 600,
+   "desc": "",
+   "m": "lataV",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 49,
+   "cat": "bebidas",
+   "nome": "Coca-Cola Zero 220ml",
+   "preco": 600,
+   "desc": "",
+   "m": "lataP",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  },
+  {
+   "id": 50,
+   "cat": "bebidas",
+   "nome": "Guaraná Antarctica 269ml",
+   "preco": 600,
+   "desc": "",
+   "m": "lataG",
+   "estoque": 10,
+   "ativo": true,
+   "foto": ""
+  }
+ ]
+}
